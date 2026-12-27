@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.zyro_cpu.twa",
+      "sha256_cert_fingerprints": [
+        "1E:B3:07:CF:83:70:43:23:79:23:FD:21:27:21:C2:77:7D:21:F3:D1:47:F1:AD:D4:6A:53:5B:12:80:47:97:E9"
+      ]
+    }
+  }
+]
