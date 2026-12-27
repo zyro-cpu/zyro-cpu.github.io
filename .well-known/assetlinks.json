@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "io.github.zyro_cpu.twa",
       "sha256_cert_fingerprints": [
-        "1E:B3:07:CF:83:70:43:23:79:23:FD:21:27:21:C2:77:7D:21:F3:D1:47:F1:AD:D4:6A:53:5B:12:80:47:97:E9"
+        "1E:B3:07:CF:83:70:43:23:79:23:FD:21:27:21:C2:77:7D:21:F3:D1:47:F1:AD:D4:6A:53:5B:12:80:47:97:E9",
+        "8C:57:21:F9:7E:C1:02:31:AB:D5:4F:54:EB:21:FD:6D:DC:36:AC:73:24:2E:65:0E:57:8B:B1:CB:8A:E0:B2:0E"
       ]
     }
   }
